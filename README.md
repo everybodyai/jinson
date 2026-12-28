@@ -1,0 +1,71 @@
+<p align="center">
+  <img src="assets/jinson.svg" width="96" height="96" alt="">
+</p>
+
+<h1 align="center">Jinson</h1>
+
+<p align="center">
+  <strong>Talk to your computer. Decide how far it goes.</strong>
+</p>
+
+<p align="center">
+  <a href="https://jinson.everybodyai.dev">Website</a> ·
+  <a href="https://github.com/everybodyai/jinson/releases">Releases</a> ·
+  <a href="https://github.com/everybodyai/jinson/issues">Issues</a> ·
+  <a href="DISCLAIMER.md">Disclaimer</a>
+</p>
+
+Jinson is an assistant for your desktop. You talk with the AI you choose, by voice or by typing, and it uses your screen,
+mouse, files and apps only as far as you allow.
+
+> [!CAUTION]
+> **Jinson can do harm, and you use it entirely at your own risk.** It lets an AI act on your computer: click, type, run
+> commands, change and delete files, and write in your name. AIs get things wrong, and what they do may be impossible to undo.
+> Jinson comes without warranty of any kind, and as far as the law allows, its makers are not liable for any damage. Read the
+> [full disclaimer](DISCLAIMER.md) before you download it. If you do not agree, do not use Jinson.
+
+> [!NOTE]
+> **The first alpha, 0.3.1, is being prepared.** It will appear under
+> [Releases](https://github.com/everybodyai/jinson/releases), for Windows, macOS and Linux. To get a message when it does,
+> choose **Watch › Custom › Releases** at the top of this page.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/window-dark.png">
+    <img src="assets/window-light.png" width="760" alt="Jinson's page What it may do: a choice of Only talk, Talk and look, and Talk, look and act, then a switch each for seeing shared screens, reading open windows and reading what you copied.">
+  </picture>
+</p>
+
+## What this repository is for
+
+It has Jinson's releases and its issues. The source code is not here; see [Terms](#terms).
+
+- **Something doesn't work, or you have an idea:** [open an issue](https://github.com/everybodyai/jinson/issues/new/choose).
+  Issues are public, so leave out names, keys and anything private.
+- **A security problem:** please [report it privately](https://github.com/everybodyai/jinson/security/advisories/new).
+
+## What it needs
+
+| System | |
+| --- | --- |
+| Windows | 64-bit Windows 10 (1809) or newer, on an Intel or AMD processor |
+| macOS | 12.3 or newer, on Apple silicon or Intel |
+| Linux | Ubuntu 24.04 or newer, or another Linux with snap, on an Intel or AMD processor |
+
+On the first start, Jinson downloads about 460 MB to hear and speak with. The Windows and macOS versions have been tried far
+less than the Linux one.
+
+You also need an AI to talk to: Claude, OpenAI, Gemini, xAI, Mistral, DeepSeek, Groq or OpenRouter with your own sign-in or
+key, or one on your own computer with QuickAI, Ollama or LM Studio. Seeing the screen, using the mouse and keyboard, and working
+in files need Claude through Claude Code so far.
+
+## Privacy
+
+Jinson has no account with us and is made to send us nothing. What you say, as text, and what you let it see go to the AI you
+choose. Sound is turned into text on your own computer. More in [Privacy](https://jinson.everybodyai.dev/privacy).
+
+## Terms
+
+- **Free to use.** Version 0.3.1 is free to use for everybody. An AI service you choose may charge you for its use.
+- **Source code.** It is not published. Whether it will be released is still to be decided.
+- **At your own risk.** The [disclaimer](DISCLAIMER.md) applies.

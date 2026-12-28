@@ -1,0 +1,11 @@
+name: An idea or a question
+description: Something Jinson could do, or something that isn't clear
+labels: [enhancement]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What would you like to do, or to know?
+      description: In your own words. For an idea, say what makes it hard today.
+    validations:
+      required: true

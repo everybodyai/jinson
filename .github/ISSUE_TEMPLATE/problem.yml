@@ -1,0 +1,43 @@
+name: Something doesn't work
+description: A fault in Jinson
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Please leave out names, addresses, keys and anything else that is private, also in pictures.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did or said, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of Jinson
+      placeholder: 0.3.1
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options: [Windows, "macOS, Apple silicon", "macOS, Intel", Linux with Wayland, Linux with X11, Linux (not sure which)]
+    validations:
+      required: true
+  - type: input
+    id: system-version
+    attributes:
+      label: Version of the system
+      placeholder: Windows 11, macOS 15, Ubuntu 26.04 with GNOME
+  - type: input
+    id: ai
+    attributes:
+      label: The AI it talked to
+      placeholder: Claude through Claude Code, Ollama, none
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: Pictures, error messages, or whether it happens every time.
