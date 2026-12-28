@@ -194,6 +194,13 @@ SOFTWARE.
 / `https://www.example.com/a/b` → `a link to example.com`.
 ```
 
+### The start of the AppImage
+
+Only in the AppImage for Linux: its first part is the [runtime of the AppImage project](https://github.com/AppImage/type2-runtime/tree/20251108),
+unchanged, under the MIT License (its text is above), Copyright (c) 2004-23 probonopd. It contains [libfuse](https://github.com/libfuse/libfuse) (LGPL-2.1),
+[squashfuse](https://github.com/vasi/squashfuse) (BSD-2-Clause), [zstd](https://github.com/facebook/zstd) (BSD-3-Clause),
+[zlib](https://zlib.net) (zlib License), [mimalloc](https://github.com/microsoft/mimalloc) (MIT) and [musl](https://musl.libc.org) (MIT). Its source code and how it is built are at the first link.
+
 ### Logos
 
 The logos of GitHub, Google, Home Assistant, Notion and Todoist on the Accounts page are from
