@@ -16,6 +16,8 @@ screen, clicks, types, runs commands, changes and deletes files, uses your accou
 - **What you say and show leaves your computer.** It goes to the AI you choose, as text and pictures, unless that AI runs on
   your computer. That service may keep it, and may charge you.
 - **This is an alpha version.** It is unfinished, has faults that are not known yet, and has been tried by few people.
+- **Only the Linux version is tested.** The Windows and macOS versions have not been tested. They may not start or may not work
+  as described, and their permissions and stop keys may fail.
 
 ## Do not use Jinson
 

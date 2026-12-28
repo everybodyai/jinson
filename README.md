@@ -26,8 +26,12 @@ mouse, files and apps only as far as you allow.
 
 > [!NOTE]
 > **The first alpha, 0.3.1, is being prepared.** It will appear under
-> [Releases](https://github.com/everybodyai/jinson/releases), for Windows, macOS and Linux. To get a message when it does,
+> [Releases](https://github.com/everybodyai/jinson/releases), for Linux, Windows and macOS. To get a message when it does,
 > choose **Watch › Custom › Releases** at the top of this page.
+
+> [!WARNING]
+> **Only the Linux version is tested.** The Windows and macOS versions have not been tested. They may not start, may not work
+> as described here, and their permissions and stop keys may fail.
 
 <p align="center">
   <picture>
@@ -46,14 +50,13 @@ It has Jinson's releases and its issues. The source code is not here; see [Terms
 
 ## What it needs
 
-| System | |
-| --- | --- |
-| Windows | 64-bit Windows 10 (1809) or newer, on an Intel or AMD processor |
-| macOS | 12.3 or newer, on Apple silicon or Intel |
-| Linux | Ubuntu 24.04 or newer, or another Linux with snap, on an Intel or AMD processor |
+| System | | Tested |
+| --- | --- | --- |
+| Linux | Ubuntu 24.04 or newer, or another Linux with snap, on an Intel or AMD processor | Yes |
+| Windows | 64-bit Windows 10 (1809) or newer, on an Intel or AMD processor | **Not tested** |
+| macOS | 12.3 or newer, on Apple silicon or Intel | **Not tested** |
 
-On the first start, Jinson downloads about 460 MB to hear and speak with. The Windows and macOS versions have been tried far
-less than the Linux one.
+On the first start, Jinson downloads about 460 MB to hear and speak with.
 
 You also need an AI to talk to: Claude, OpenAI, Gemini, xAI, Mistral, DeepSeek, Groq or OpenRouter with your own sign-in or
 key, or one on your own computer with QuickAI, Ollama or LM Studio. Seeing the screen, using the mouse and keyboard, and working
