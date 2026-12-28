@@ -65,7 +65,7 @@ in files need Claude through Claude Code so far.
 ## Privacy
 
 Jinson has no account with us and is made to send us nothing. What you say, as text, and what you let it see go to the AI you
-choose. Sound is turned into text on your own computer. More in [Privacy](https://jinson.everybodyai.dev/privacy).
+choose. Sound is turned into text on your own computer. More in [Privacy](PRIVACY.md).
 
 ## Terms
 
