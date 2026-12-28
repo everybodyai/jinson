@@ -69,6 +69,11 @@ choose. Sound is turned into text on your own computer. More in [Privacy](https:
 
 ## Terms
 
-- **Free to use.** Version 0.3.1 is free to use for everybody. An AI service you choose may charge you for its use.
+- **Free to use.** Version 0.3.1 is free to use for everybody, at work too. An AI service you choose may charge you for its use.
+- **Commercial use.** Nothing in Jinson, and nothing it downloads to hear and speak, needs a paid license. The AI you connect may
+  need a business plan or a license of its own: for Claude, a Team, Enterprise or Console (API) account.
+  [Which services and models, and what they need](COMMERCIAL_USE.md)
+- **What it is made from.** [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md) names the work of others in Jinson and in what it
+  downloads, with their licenses.
 - **Source code.** It is not published. Whether it will be released is still to be decided.
 - **At your own risk.** The [disclaimer](DISCLAIMER.md) applies.
