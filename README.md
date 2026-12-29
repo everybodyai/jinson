@@ -26,13 +26,13 @@ mouse, files and apps only as far as you allow.
 
 > [!NOTE]
 > **The first alpha, 0.3.1, is out:** [download it](https://github.com/everybodyai/jinson/releases/tag/v0.3.1) for Linux, or for
-> Windows, where it is not tested. Or install it with [Homebrew](https://github.com/everybodyai/homebrew-jinson) on Linux:
+> Windows and macOS, where it is not tested. Or install it with [Homebrew](https://github.com/everybodyai/homebrew-jinson) on Linux:
 > `brew install everybodyai/jinson/jinson`, or with [Scoop](https://github.com/everybodyai/scoop-jinson) on Windows. To get a
 > message about new versions, choose **Watch › Custom › Releases** at the top of this page.
 
 > [!WARNING]
-> **Only the Linux version is tested.** The Windows version has not been tested. It may not start, may not work as described
-> here, and its permissions and stop keys may fail. There is no macOS version yet.
+> **Only the Linux version is tested.** The Windows and macOS versions have not been tested. They may not start, may
+> not work as described here, and their permissions and stop keys may fail. Nobody has started the Mac apps on a Mac yet.
 
 <p align="center">
   <picture>
@@ -55,7 +55,7 @@ It has Jinson's releases and its issues. The source code is not here; see [Terms
 | --- | --- | --- |
 | Linux | Ubuntu 24.04 or newer, or another Linux as new (glibc 2.39), on an Intel or AMD processor | On Ubuntu, with GNOME |
 | Windows | 64-bit Windows 10 (1809) or newer, on an Intel or AMD processor | **Not tested** |
-| macOS | Not available yet | |
+| macOS | macOS 12.3 or newer, on Apple silicon (M1 or later) or an Intel processor | **Not tested** |
 
 On the first start, Jinson downloads about 460 MB to hear and speak with.
 
