@@ -26,8 +26,9 @@ mouse, files and apps only as far as you allow.
 
 > [!NOTE]
 > **The first alpha, 0.3.1, is out:** [download it](https://github.com/everybodyai/jinson/releases/tag/v0.3.1) for Linux, or for
-> Windows, where it is not tested. A snap for Linux follows. To get a message about new versions, choose
-> **Watch › Custom › Releases** at the top of this page.
+> Windows, where it is not tested. Or install it with [Homebrew](https://github.com/everybodyai/homebrew-jinson) on Linux:
+> `brew install everybodyai/jinson/jinson`, or with [Scoop](https://github.com/everybodyai/scoop-jinson) on Windows. To get a
+> message about new versions, choose **Watch › Custom › Releases** at the top of this page.
 
 > [!WARNING]
 > **Only the Linux version is tested.** The Windows version has not been tested. It may not start, may not work as described
