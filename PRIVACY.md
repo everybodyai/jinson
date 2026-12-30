@@ -1,6 +1,6 @@
 # Privacy
 
-What Jinson sends, and to whom. For Jinson 0.3.1.
+What Jinson sends, and to whom. For Jinson 0.3.2.
 
 **Jinson has no account with us, and is made to send us nothing:** no usage figures, no error reports, no recordings.
 

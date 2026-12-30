@@ -1,7 +1,7 @@
 # Third-party licenses
 
 Jinson contains, downloads or works with the things below, which others made. Each keeps its own license, and each license
-applies only to what it covers. This list is for Jinson 0.3.1 on Linux, Windows and macOS.
+applies only to what it covers. This list is for Jinson 0.3.2 on Linux, Windows and macOS.
 
 **For use at work:** nothing in this list forbids commercial use or needs a license you have to pay for. Attribution is what these
 licenses ask for, and this list gives it. If you pass Jinson's downloads on to others, their terms for that apply to you: for

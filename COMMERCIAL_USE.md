@@ -1,6 +1,6 @@
 # Commercial use
 
-**Jinson 0.3.1 is free to use for everybody, at work too.** Nothing in it, and nothing it downloads to hear and speak, forbids
+**Jinson 0.3.2 is free to use for everybody, at work too.** Nothing in it, and nothing it downloads to hear and speak, forbids
 commercial use or needs a license you have to pay for. What those parts ask for is attribution, which
 [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md) gives.
 
