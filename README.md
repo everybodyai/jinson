@@ -71,7 +71,7 @@ choose. With Claude Code, that includes what is connected to your Claude account
 
 ## Terms
 
-- **Free to use.** Version 0.3.3 is free to use for everybody, at work too. An AI service you choose may charge you for its use.
+- **Free to use.** Jinson is free for personal and commercial use. An AI service you choose may charge you for its use.
 - **Commercial use.** Nothing in Jinson, and nothing it downloads to hear and speak, needs a paid license. The AI you connect may
   need a business plan or a license of its own: for Claude, a Team, Enterprise or Console (API) account.
   [Which services and models, and what they need](COMMERCIAL_USE.md)
