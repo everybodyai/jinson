@@ -25,8 +25,8 @@ mouse, files and apps only as far as you allow.
 > [full disclaimer](DISCLAIMER.md) before you download it. If you do not agree, do not use Jinson.
 
 > [!NOTE]
-> **The alpha 0.3.2 is out:** [download it](https://github.com/everybodyai/jinson/releases/tag/v0.3.2) for Linux or Windows. For
-> macOS there is still [0.3.1](https://github.com/everybodyai/jinson/releases/tag/v0.3.1). Or install it with [Homebrew](https://github.com/everybodyai/homebrew-jinson) on Linux:
+> **The alpha 0.3.3 is out:** [download it](https://github.com/everybodyai/jinson/releases/tag/v0.3.3) for Linux, Windows or
+> macOS. Or install it with [Homebrew](https://github.com/everybodyai/homebrew-jinson) on Linux:
 > `brew install everybodyai/jinson/jinson`, or with [Scoop](https://github.com/everybodyai/scoop-jinson) on Windows. To get a
 > message about new versions, choose **Watch › Custom › Releases** at the top of this page.
 
@@ -60,17 +60,18 @@ It has Jinson's releases and its issues. The source code is not here; see [Terms
 On the first start, Jinson downloads about 460 MB to hear and speak with.
 
 You also need an AI to talk to: Claude, OpenAI, Gemini, xAI, Mistral, DeepSeek, Groq or OpenRouter with your own sign-in or
-key, or one on your own computer with QuickAI, Ollama or LM Studio. Seeing the screen, using the mouse and keyboard, and working
-in files need Claude through Claude Code so far.
+key, or one on your own computer with QuickAI, Ollama or LM Studio. Claude through Claude Code can see your screen, use the mouse
+and keyboard, and work in files, as far as you allow. Another AI only talks and looks things up, until you let it use Jinson's
+tools too; not every AI can.
 
 ## Privacy
 
 Jinson has no account with us and is made to send us nothing. What you say, as text, and what you let it see go to the AI you
-choose. Sound is turned into text on your own computer. More in [Privacy](PRIVACY.md).
+choose. With Claude Code, that includes what is connected to your Claude account, unless you switch it off. Sound is turned into text on your own computer. More in [Privacy](PRIVACY.md).
 
 ## Terms
 
-- **Free to use.** Version 0.3.2 is free to use for everybody, at work too. An AI service you choose may charge you for its use.
+- **Free to use.** Version 0.3.3 is free to use for everybody, at work too. An AI service you choose may charge you for its use.
 - **Commercial use.** Nothing in Jinson, and nothing it downloads to hear and speak, needs a paid license. The AI you connect may
   need a business plan or a license of its own: for Claude, a Team, Enterprise or Console (API) account.
   [Which services and models, and what they need](COMMERCIAL_USE.md)

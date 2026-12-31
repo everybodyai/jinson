@@ -1,15 +1,23 @@
 # Privacy
 
-What Jinson sends, and to whom. For Jinson 0.3.2.
+What Jinson sends, and to whom. For Jinson 0.3.3.
 
 **Jinson has no account with us, and is made to send us nothing:** no usage figures, no error reports, no recordings.
 
 ## What goes to the AI you choose
 
-- What you say, as text, and what you type, with the conversation so far.
+- What you say, as text, and what you type, with the conversation so far. In a new Jinson the microphone is open while Jinson
+  is on. What is said in the room is taken for you, and sent as text, after its name, and for a short while after its hello and
+  after each reply. You can switch this off, or go on without a voice.
 - Pictures of the screens you share, when it looks at them.
-- What it reads in the files, windows, clipboard and accounts you allow.
+- What it reads in the files, windows, clipboard and accounts you allow. An AI other than Claude through Claude Code gets
+  these, and pictures of your screens, only after you switch that on for it.
+- **What is connected to your Claude account,** such as mail and documents, if you talk to Claude through Claude Code. This is on
+  until you switch it off. Jinson lets Claude read there without asking, and is made to ask you before anything else.
+- What it searches for and the pages it opens on the internet, if it can do that by itself. This is on until you switch it off.
 - The topics and skills it needs, except topics marked to stay on this computer, which only an AI that runs there gets.
+
+When you set up an AI, Jinson tries out once what it can do: a search, a page, a small picture made for this, a tool.
 
 If that AI is a service, its own privacy terms apply, and it may keep what it gets. If it runs on your computer, this stays on
 your computer.

@@ -1,7 +1,7 @@
 # Third-party licenses
 
 Jinson contains, downloads or works with the things below, which others made. Each keeps its own license, and each license
-applies only to what it covers. This list is for Jinson 0.3.2 on Linux, Windows and macOS.
+applies only to what it covers. This list is for Jinson 0.3.3 on Linux, Windows and macOS.
 
 **For use at work:** nothing in this list forbids commercial use or needs a license you have to pay for. Attribution is what these
 licenses ask for, and this list gives it. If you pass Jinson's downloads on to others, their terms for that apply to you: for
@@ -216,7 +216,7 @@ against a known SHA-256. The two programs run apart from Jinson, as programs of 
 
 | What | From | License |
 |---|---|---|
-| **quickai-voice** 0.6.0, the program that speaks and hears | [everybodyai/quickai-voice](https://github.com/everybodyai/quickai-voice), with its [source code](https://github.com/everybodyai/quickai-voice/tree/v0.6.0) | [GPL-3.0](https://github.com/everybodyai/quickai-voice/blob/v0.6.0/LICENSE). [What is inside](#inside-the-downloaded-programs) |
+| **quickai-voice** 0.6.1, the program that speaks and hears | [everybodyai/quickai-voice](https://github.com/everybodyai/quickai-voice), with its [source code](https://github.com/everybodyai/quickai-voice/tree/v0.6.1) | [GPL-3.0](https://github.com/everybodyai/quickai-voice/blob/v0.6.1/LICENSE). [What is inside](#inside-the-downloaded-programs) |
 | **quickai-whisper** 0.2.0, the program that writes down speech | [everybodyai/quickai-whisper](https://github.com/everybodyai/quickai-whisper), from [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | [MIT](https://github.com/everybodyai/quickai-whisper/blob/v0.2.0/LICENSE), both. [What is inside](#inside-the-downloaded-programs) |
 | **Kokoro** 1.0, the voices | [hexgrad/Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M), packed by [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0). The archive also has pronunciation data of [espeak-ng](https://github.com/espeak-ng/espeak-ng) (GPL-3.0 or later) and the dictionary of [jieba](https://github.com/fxsjy/jieba) (MIT). Among the recordings the voices learned from are [Koniwa](https://github.com/koniwa/koniwa) (CC BY 3.0) and [SIWIS](https://datashare.ed.ac.uk/handle/10283/2353) (CC BY 4.0) |
 | **Parakeet Ultra**, hears the languages of Europe | [moondream/parakeet-ultra](https://huggingface.co/moondream/parakeet-ultra) by Moondream, trained further from [parakeet-tdt-0.6b-v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) by NVIDIA; [converted to ONNX and made smaller (8 bits)](https://huggingface.co/csukuangfj/sherpa-onnx-nemo-parakeet-tdt-0.6b-ultra-int8) by csukuangfj | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
@@ -228,12 +228,12 @@ against a known SHA-256. The two programs run apart from Jinson, as programs of 
 
 ## Inside the downloaded programs
 
-**quickai-voice 0.6.0** as a whole is under the GPL-3.0, because it contains espeak-ng. Anyone may use it for any purpose, at work
+**quickai-voice 0.6.1** as a whole is under the GPL-3.0, because it contains espeak-ng. Anyone may use it for any purpose, at work
 too. Whoever passes it on has to pass on its license and offer its source. It is made from:
 
 | Part | License | Source |
 |---|---|---|
-| quickai-voice itself | GPL-3.0 | [everybodyai/quickai-voice, v0.6.0](https://github.com/everybodyai/quickai-voice/tree/v0.6.0) |
+| quickai-voice itself | GPL-3.0 | [everybodyai/quickai-voice, v0.6.1](https://github.com/everybodyai/quickai-voice/tree/v0.6.1) |
 | espeak-ng, © Jonathan Duddington, Reece H. Dunn and others | GPL-3.0 or later; its Unicode data, Unicode license | [the version used](https://github.com/csukuangfj/espeak-ng/tree/ed530aa113046142eb5115cf2fc9157854d0ffe1) |
 | sherpa-onnx 1.13.8, with code from Kaldi and k2 | Apache-2.0 | [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx/tree/v1.13.8) |
 | ONNX Runtime 1.28.2, © Microsoft | MIT; its own parts are in `ThirdPartyNotices-onnxruntime.txt`, which comes with the program | [microsoft/onnxruntime](https://github.com/microsoft/onnxruntime) |
