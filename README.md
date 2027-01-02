@@ -25,7 +25,7 @@ mouse, files and apps only as far as you allow.
 > [full disclaimer](DISCLAIMER.md) before you download it. If you do not agree, do not use Jinson.
 
 > [!NOTE]
-> **The alpha 0.3.3 is out:** [download it](https://github.com/everybodyai/jinson/releases/tag/v0.3.3) for Linux, Windows or
+> **The alpha 0.3.4 is out:** [download it](https://github.com/everybodyai/jinson/releases/tag/v0.3.4) for Linux, Windows or
 > macOS. Or install it with [Homebrew](https://github.com/everybodyai/homebrew-jinson) on Linux:
 > `brew install everybodyai/jinson/jinson`, or with [Scoop](https://github.com/everybodyai/scoop-jinson) on Windows. To get a
 > message about new versions, choose **Watch › Custom › Releases** at the top of this page.
@@ -67,13 +67,15 @@ tools too; not every AI can.
 ## Privacy
 
 Jinson has no account with us and is made to send us nothing. What you say, as text, and what you let it see go to the AI you
-choose. With Claude Code, that includes what is connected to your Claude account, unless you switch it off. Sound is turned into text on your own computer. More in [Privacy](PRIVACY.md).
+choose. With Claude Code, that includes what is connected to your Claude account, unless you switch it off. Sound is turned into text on your own computer. A
+recorder, off until you start it, keeps everything the microphone hears there. More in [Privacy](PRIVACY.md).
 
 ## Terms
 
 - **Free to use.** Jinson is free for personal and commercial use. An AI service you choose may charge you for its use.
-- **Commercial use.** Nothing in Jinson, and nothing it downloads to hear and speak, needs a paid license. The AI you connect may
-  need a business plan or a license of its own: for Claude, a Team, Enterprise or Console (API) account.
+- **Commercial use.** Nothing in Jinson, and nothing it needs to hear and speak, needs a paid license. Some voices for other languages,
+  which you can choose besides, limit commercial use. The AI you connect may need a business plan or a license of its own: for
+  Claude, a Team, Enterprise or Console (API) account.
   [Which services and models, and what they need](COMMERCIAL_USE.md)
 - **What it is made from.** [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md) names the work of others in Jinson and in what it
   downloads, with their licenses.

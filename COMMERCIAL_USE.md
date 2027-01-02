@@ -1,8 +1,11 @@
 # Commercial use
 
-**Jinson is free for personal and commercial use.** Nothing in it, and nothing it downloads to hear and speak, forbids
-commercial use or needs a license you have to pay for. What those parts ask for is attribution, which
+**Jinson is free for personal and commercial use.** Nothing in it, and nothing it needs to hear and speak, forbids commercial use
+or needs a license you have to pay for. What those parts ask for is attribution, which
 [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md) gives.
+
+**Some voices for other languages, which you can choose besides, limit commercial use:** see
+[below](#voices-for-other-languages).
 
 **The AI you connect may need a plan or license of its own.** You get that from whoever makes it, not from us.
 
@@ -38,17 +41,31 @@ The programs may be used at work: **QuickAI** and **Ollama** are under the MIT L
 | **Gemma Terms of Use** | Has [conditions](https://ai.google.dev/gemma/terms) on what it is used for and on passing it on | Gemma 3 |
 | **Apache-2.0**, **MIT** | Allowed. Keep the notices if you pass the model on | |
 
+## Voices for other languages
+
+Jinson's own voice may be used at work. Under **Voice → Speaking → Other languages** you can choose further voices, each with a
+license of its own. Jinson asks you to agree before it downloads or uses one that limits commercial use:
+
+| Voices | At work |
+| --- | --- |
+| Those of **MMS** by Meta, and some of Piper's, under **CC BY-NC 4.0** or **CC BY-NC-SA 4.0** | **Not allowed**, neither the voice nor recordings of what it says |
+| Piper's voices made from **IndicTTS** by IIT Madras, such as Meera and Arjun for Malayalam | Only with an agreement with them: see [their license](https://www.iitm.ac.in/donlab/indictts/downloads/license.pdf) |
+| All the others, such as **Mithi** and most of Piper's | Allowed. Some ask for attribution |
+
+The window shows the license of each voice, and the [list of all voices](THIRD_PARTY_LICENSES.md#voices-for-other-languages) has them
+by license.
+
 ## If you pass parts on
 
 Using these parts asks nothing more of you. Giving copies to others does:
 
 - **quickai-voice** is under the **GPL-3.0**: pass on its license and offer its
-  [source code](https://github.com/everybodyai/quickai-voice/tree/v0.6.0).
+  [source code](https://github.com/everybodyai/quickai-voice/tree/v0.7.0).
 - **Parakeet Ultra**, which hears the languages of Europe, is under **CC BY 4.0**: name Moondream and NVIDIA, link to the license, and
   say what was changed.
 - For everything else, keep the notices in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
 
 ---
 
-This is how we read these terms on 28 December 2026. It is not legal advice, terms change, and what their owners write is what
+This is how we read these terms on 2 January 2027. It is not legal advice, terms change, and what their owners write is what
 counts. Other services and extensions you add have terms of their own.

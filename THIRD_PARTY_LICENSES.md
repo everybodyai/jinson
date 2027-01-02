@@ -1,15 +1,17 @@
 # Third-party licenses
 
 Jinson contains, downloads or works with the things below, which others made. Each keeps its own license, and each license
-applies only to what it covers. This list is for Jinson 0.3.3 on Linux, Windows and macOS.
+applies only to what it covers. This list is for Jinson 0.3.4 on Linux, Windows and macOS.
 
-**For use at work:** nothing in this list forbids commercial use or needs a license you have to pay for. Attribution is what these
-licenses ask for, and this list gives it. If you pass Jinson's downloads on to others, their terms for that apply to you: for
+**For use at work:** nothing in Jinson, and nothing it needs, forbids commercial use or needs a license you have to pay for.
+Attribution is what these licenses ask for, and this list gives it. **Some of the [voices for other languages](#voices-for-other-languages),
+which you choose yourself, limit commercial use.** Jinson neither downloads nor uses one of these before you agree to its license. If you pass Jinson's downloads on to others, their terms for that apply to you: for
 quickai-voice, the GPL. The AI you connect is another matter: see
 [Commercial use](https://github.com/everybodyai/jinson/blob/main/COMMERCIAL_USE.md).
 
-- [In Jinson](#in-jinson): the font, the logos, code from QuickAI
+- [In Jinson](#in-jinson): the font, the logos, code from QuickAI and TinyASR
 - [Downloaded by Jinson](#downloaded-by-jinson): the programs and models it hears and speaks with
+- [Voices for other languages](#voices-for-other-languages), if you choose some
 - [Inside the downloaded programs](#inside-the-downloaded-programs): what those are made from in turn
 - [Used if you have them](#used-if-you-have-them): programs that are not part of Jinson
 - [Rust libraries](THIRD_PARTY_LIBRARIES.md), in a file of their own: what Jinson's programs are built from, with all license texts
@@ -194,6 +196,11 @@ SOFTWARE.
 / `https://www.example.com/a/b` → `a link to example.com`.
 ```
 
+### TinyASR
+
+The code that runs the speech models of the same name, by [dkaraush](https://github.com/dkaraush/tinyasr/tree/82df8aaa266baacd80f54f80459028dd24e55b31),
+unchanged, under the [Apache License 2.0](THIRD_PARTY_LIBRARIES.md#apache-license-20). Only its build settings differ.
+
 ### The start of the AppImage
 
 Only in the AppImage for Linux: its first part is the [runtime of the AppImage project](https://github.com/AppImage/type2-runtime/tree/20251108),
@@ -212,29 +219,146 @@ have no part in it.
 ## Downloaded by Jinson
 
 These are not in Jinson's packages. Jinson downloads them when you set up what it hears and speaks with, and checks each
-against a known SHA-256. The two programs run apart from Jinson, as programs of their own.
+against a known SHA-256. It downloads only what your languages need. The two programs run apart from Jinson, as programs of their own.
 
 | What | From | License |
 |---|---|---|
-| **quickai-voice** 0.6.1, the program that speaks and hears | [everybodyai/quickai-voice](https://github.com/everybodyai/quickai-voice), with its [source code](https://github.com/everybodyai/quickai-voice/tree/v0.6.1) | [GPL-3.0](https://github.com/everybodyai/quickai-voice/blob/v0.6.1/LICENSE). [What is inside](#inside-the-downloaded-programs) |
+| **quickai-voice** 0.7.0, the program that speaks and hears | [everybodyai/quickai-voice](https://github.com/everybodyai/quickai-voice), with its [source code](https://github.com/everybodyai/quickai-voice/tree/v0.7.0) | [GPL-3.0](https://github.com/everybodyai/quickai-voice/blob/v0.7.0/LICENSE). [What is inside](#inside-the-downloaded-programs) |
 | **quickai-whisper** 0.2.0, the program that writes down speech | [everybodyai/quickai-whisper](https://github.com/everybodyai/quickai-whisper), from [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | [MIT](https://github.com/everybodyai/quickai-whisper/blob/v0.2.0/LICENSE), both. [What is inside](#inside-the-downloaded-programs) |
 | **Kokoro** 1.0, the voices | [hexgrad/Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M), packed by [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0). The archive also has pronunciation data of [espeak-ng](https://github.com/espeak-ng/espeak-ng) (GPL-3.0 or later) and the dictionary of [jieba](https://github.com/fxsjy/jieba) (MIT). Among the recordings the voices learned from are [Koniwa](https://github.com/koniwa/koniwa) (CC BY 3.0) and [SIWIS](https://datashare.ed.ac.uk/handle/10283/2353) (CC BY 4.0) |
 | **Parakeet Ultra**, hears the languages of Europe | [moondream/parakeet-ultra](https://huggingface.co/moondream/parakeet-ultra) by Moondream, trained further from [parakeet-tdt-0.6b-v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) by NVIDIA; [converted to ONNX and made smaller (8 bits)](https://huggingface.co/csukuangfj/sherpa-onnx-nemo-parakeet-tdt-0.6b-ultra-int8) by csukuangfj | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| **Omnilingual ASR** 300M, hears Arabic, the languages of India and more | [facebookresearch/omnilingual-asr](https://github.com/facebookresearch/omnilingual-asr), © 2025 Meta Platforms, Inc. and affiliates; converted by sherpa-onnx | [Apache-2.0](https://github.com/facebookresearch/omnilingual-asr/blob/main/LICENSE) |
+| **TinyASR**, hears about 70 languages | [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR), trained on [YODAS](https://huggingface.co/datasets/espnet/yodas) (CC BY 3.0). The code that runs it is in Jinson: [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr) | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| **Omnilingual ASR** 300M, tells languages apart, and hears those that the others don't know | [facebookresearch/omnilingual-asr](https://github.com/facebookresearch/omnilingual-asr), © 2025 Meta Platforms, Inc. and affiliates; converted by sherpa-onnx | [Apache-2.0](https://github.com/facebookresearch/omnilingual-asr/blob/main/LICENSE) |
 | **Whisper** base, small and large-v3-turbo, hear the other languages | [openai/whisper](https://github.com/openai/whisper), © 2022 OpenAI; [converted for whisper.cpp](https://huggingface.co/ggerganov/whisper.cpp) | [MIT](https://github.com/openai/whisper/blob/main/LICENSE) |
 | **The wake word's model**, sherpa-onnx-kws-zipformer-gigaspeech-3.3M | [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx/releases/tag/kws-models), by pkufool | Apache-2.0, as its README says |
 | **CAM++**, tells voices apart | [modelscope/3D-Speaker](https://github.com/modelscope/3D-Speaker); [converted](https://huggingface.co/csukuangfj/speaker-embedding-models) by csukuangfj | [Apache-2.0](https://github.com/modelscope/3D-Speaker/blob/main/LICENSE) |
 | **Silero VAD**, finds speech in sound | [snakers4/silero-vad](https://github.com/snakers4/silero-vad) | [MIT](https://github.com/snakers4/silero-vad/blob/master/LICENSE) |
 
+### Voices for other languages
+
+Jinson's own voice is Kokoro. A voice for another language is downloaded only when you choose it, and only that one. One whose
+license limits what you may use it for is neither downloaded nor used before you agree to that license. Those called *mithi-* are one
+model, [Mithi v2 Flash](https://huggingface.co/Oomni/mithi-v2-flash) by Oomni, built on Kokoro, Maya2-native and misaki (all
+Apache-2.0) and [indic-bert](https://huggingface.co/ai4bharat/indic-bert) (MIT). Most are
+[Piper](https://github.com/rhasspy/piper)'s, from [rhasspy/piper-voices](https://huggingface.co/rhasspy/piper-voices), where each
+voice's page names its makers and the recordings it learned from; [these are listed below](#what-pipers-voices-learned-from). Those called *-mms* are
+[Massively Multilingual Speech](https://huggingface.co/facebook/mms-tts) by Meta,
+[converted](https://huggingface.co/willwade/mms-tts-multilingual-models-onnx) by willwade; *arabic-nabra* is
+[Nabra](https://huggingface.co/oddadmix/Nabra-82M-v0.1); those called *-cv* are by [Coqui](https://github.com/coqui-ai/TTS), and
+*afrikaans-nwu* is of [Mimic 3](https://github.com/MycroftAI/mimic3-voices). Many were packed by
+[sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models). Piper's and Mithi's voices are read with pronunciation data of
+[espeak-ng](https://github.com/espeak-ng/espeak-ng) (GPL-3.0 or later).
+
+| License | Voices |
+|---|---|
+| [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | [albanian-edon](https://huggingface.co/rhasspy/piper-voices/tree/main/sq/sq_AL/edon), [bulgarian-dimitar](https://huggingface.co/rhasspy/piper-voices/tree/main/bg/bg_BG/dimitar), [czech-jirka](https://huggingface.co/rhasspy/piper-voices/tree/main/cs/cs_CZ/jirka), [danish-talesyntese](https://huggingface.co/rhasspy/piper-voices/tree/main/da/da_DK/talesyntese), [dutch-alex](https://huggingface.co/rhasspy/piper-voices/tree/main/nl/nl_NL/alex), [dutch-nathalie](https://huggingface.co/rhasspy/piper-voices/tree/main/nl/nl_BE/nathalie), [dutch-pim](https://huggingface.co/rhasspy/piper-voices/tree/main/nl/nl_NL/pim), [dutch-rdh](https://huggingface.co/rhasspy/piper-voices/tree/main/nl/nl_BE/rdh), [dutch-ronnie](https://huggingface.co/rhasspy/piper-voices/tree/main/nl/nl_NL/ronnie), [finnish-harri](https://huggingface.co/rhasspy/piper-voices/tree/main/fi/fi_FI/harri), [french-gilles](https://huggingface.co/rhasspy/piper-voices/tree/main/fr/fr_FR/gilles), [german-kerstin](https://huggingface.co/rhasspy/piper-voices/tree/main/de/de_DE/kerstin), [german-thorsten](https://huggingface.co/rhasspy/piper-voices/tree/main/de/de_DE/thorsten), [greek-rapunzelina](https://huggingface.co/rhasspy/piper-voices/tree/main/el/el_GR/rapunzelina), [hungarian-anna](https://huggingface.co/rhasspy/piper-voices/tree/main/hu/hu_HU/anna), [hungarian-berta](https://huggingface.co/rhasspy/piper-voices/tree/main/hu/hu_HU/berta), [hungarian-imre](https://huggingface.co/rhasspy/piper-voices/tree/main/hu/hu_HU/imre), [italian-paola](https://huggingface.co/rhasspy/piper-voices/tree/main/it/it_IT/paola), [latvian-aivars](https://huggingface.co/rhasspy/piper-voices/tree/main/lv/lv_LV/aivars), [nepali-chitwan](https://huggingface.co/rhasspy/piper-voices/tree/main/ne/ne_NP/chitwan), [norwegian-talesyntese](https://huggingface.co/rhasspy/piper-voices/tree/main/no/no_NO/talesyntese), [persian-amir](https://huggingface.co/rhasspy/piper-voices/tree/main/fa/fa_IR/amir), [persian-ganji](https://huggingface.co/rhasspy/piper-voices/tree/main/fa/fa_IR/ganji), [persian-reza](https://huggingface.co/rhasspy/piper-voices/tree/main/fa/fa_IR/reza_ibrahim), [polish-darkman](https://huggingface.co/rhasspy/piper-voices/tree/main/pl/pl_PL/darkman), [polish-gosia](https://huggingface.co/rhasspy/piper-voices/tree/main/pl/pl_PL/gosia), [polish-mc-speech](https://huggingface.co/rhasspy/piper-voices/tree/main/pl/pl_PL/mc_speech), [portuguese-cadu](https://huggingface.co/rhasspy/piper-voices/tree/main/pt/pt_BR/cadu), [portuguese-faber](https://huggingface.co/rhasspy/piper-voices/tree/main/pt/pt_BR/faber), [portuguese-jeff](https://huggingface.co/rhasspy/piper-voices/tree/main/pt/pt_BR/jeff), [portuguese-tugao](https://huggingface.co/rhasspy/piper-voices/tree/main/pt/pt_PT/tug%C3%A3o), [romanian-mihai](https://huggingface.co/rhasspy/piper-voices/tree/main/ro/ro_RO/mihai), [russian-denis](https://huggingface.co/rhasspy/piper-voices/tree/main/ru/ru_RU/denis), [russian-dmitri](https://huggingface.co/rhasspy/piper-voices/tree/main/ru/ru_RU/dmitri), [slovak-lili](https://huggingface.co/rhasspy/piper-voices/tree/main/sk/sk_SK/lili), [spanish-davefx](https://huggingface.co/rhasspy/piper-voices/tree/main/es/es_ES/davefx), [swedish-nst](https://huggingface.co/rhasspy/piper-voices/tree/main/sv/sv_SE/nst), turkish-fahrettin, turkish-fettah |
+| [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [spanish-sharvard](https://huggingface.co/rhasspy/piper-voices/tree/main/es/es_ES/sharvard) |
+| [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [basque-antton](https://huggingface.co/rhasspy/piper-voices/tree/main/eu/eu_ES/antton), [basque-maider](https://huggingface.co/rhasspy/piper-voices/tree/main/eu/eu_ES/maider), [czech-kasandra](https://huggingface.co/rhasspy/piper-voices/tree/main/cs/cs_CZ/kasandra), [estonian-news](https://huggingface.co/rhasspy/piper-voices/tree/main/et/et_EE/news), [french-siwis](https://huggingface.co/rhasspy/piper-voices/tree/main/fr/fr_FR/siwis), [icelandic-bui](https://huggingface.co/rhasspy/piper-voices/tree/main/is/is_IS/bui), [icelandic-salka](https://huggingface.co/rhasspy/piper-voices/tree/main/is/is_IS/salka), [icelandic-steinn](https://huggingface.co/rhasspy/piper-voices/tree/main/is/is_IS/steinn), [icelandic-ugla](https://huggingface.co/rhasspy/piper-voices/tree/main/is/is_IS/ugla), [italian-serena](https://huggingface.co/rhasspy/piper-voices/tree/main/it/it_IT/serena), [kazakh-issai](https://huggingface.co/rhasspy/piper-voices/tree/main/kk/kk_KZ/issai), [lithuanian-reginute](https://huggingface.co/rhasspy/piper-voices/tree/main/lt/lt_LT/reginute1), [slovenian-artur](https://huggingface.co/rhasspy/piper-voices/tree/main/sl/sl_SI/artur), [swedish-alma](https://huggingface.co/rhasspy/piper-voices/tree/main/sv/sv_SE/alma), [telugu-venkatesh](https://huggingface.co/rhasspy/piper-voices/tree/main/te/te_IN/venkatesh), [vietnamese-vais1000](https://huggingface.co/rhasspy/piper-voices/tree/main/vi/vi_VN/vais1000), [welsh-bu-tts](https://huggingface.co/rhasspy/piper-voices/tree/main/cy/cy_GB/bu_tts) |
+| [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [catalan-ona](https://huggingface.co/rhasspy/piper-voices/tree/main/ca/ca_ES/upc_ona), [catalan-pau](https://huggingface.co/rhasspy/piper-voices/tree/main/ca/ca_ES/upc_pau) |
+| [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | afrikaans-nwu, [french-upmc](https://huggingface.co/rhasspy/piper-voices/tree/main/fr/fr_FR/upmc), [spanish-daniela](https://huggingface.co/rhasspy/piper-voices/tree/main/es/es_AR/daniela) |
+| [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) | arabic-nabra, mithi-bengali, mithi-gujarati, mithi-hindi, mithi-kannada, mithi-malayalam, mithi-marathi, mithi-punjabi, mithi-tamil, mithi-telugu, [spanish-claude](https://huggingface.co/rhasspy/piper-voices/tree/main/es/es_MX/claude), [ukrainian-mykyta](https://huggingface.co/rhasspy/piper-voices/tree/main/uk/uk_UA/mykyta), [ukrainian-tetiana](https://huggingface.co/rhasspy/piper-voices/tree/main/uk/uk_UA/tetiana) |
+| [MIT](https://opensource.org/license/mit) | [urdu-aegis](https://huggingface.co/rhasspy/piper-voices/tree/main/ur/ur_PK/aegis_female), [urdu-fasih](https://huggingface.co/rhasspy/piper-voices/tree/main/ur/ur_PK/fasih) |
+| [BSD-3-Clause](https://opensource.org/license/bsd-3-clause) | bulgarian-cv, croatian-cv, lithuanian-cv, maltese-cv |
+| [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) | [french-tom](https://huggingface.co/rhasspy/piper-voices/tree/main/fr/fr_FR/tom) |
+| [GPL-2.0](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html) | [armenian-gor](https://huggingface.co/rhasspy/piper-voices/tree/main/hy/hy_AM/gor) |
+| [Unlicense](https://unlicense.org) | [spanish-ald](https://huggingface.co/rhasspy/piper-voices/tree/main/es/es_MX/ald) |
+| [IndicTTS, IIT Madras](https://www.iitm.ac.in/donlab/indictts/downloads/license.pdf). **For commercial use they ask for an agreement with them** | [hindi-rohan](https://huggingface.co/rhasspy/piper-voices/tree/main/hi/hi_IN/rohan), [malayalam-arjun](https://huggingface.co/rhasspy/piper-voices/tree/main/ml/ml_IN/arjun), [malayalam-meera](https://huggingface.co/rhasspy/piper-voices/tree/main/ml/ml_IN/meera), [telugu-maya](https://huggingface.co/rhasspy/piper-voices/tree/main/te/te_IN/maya) |
+| [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). **Not for commercial use** | assamese-mms, azerbaijani-mms, bengali-mms, burmese-mms, faroese-mms, filipino-mms, [greek-joy](https://huggingface.co/rhasspy/piper-voices/tree/main/el/el_GR/joy), gujarati-mms, haitian-mms, hausa-mms, hebrew-mms, indonesian-mms, javanese-mms, kannada-mms, khmer-mms, lao-mms, malagasy-mms, malay-mms, marathi-mms, mongolian-mms, punjabi-mms, shona-mms, somali-mms, sundanese-mms, swahili-mms, tajik-mms, tamil-mms, tatar-mms, thai-mms, turkish-mms, turkmen-mms, uzbek-mms, yoruba-mms |
+| [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). **Not for commercial use** | [hindi-pratham](https://huggingface.co/rhasspy/piper-voices/tree/main/hi/hi_IN/pratham), [hindi-priyamvada](https://huggingface.co/rhasspy/piper-voices/tree/main/hi/hi_IN/priyamvada), [korean-kss](https://huggingface.co/rhasspy/piper-voices/tree/main/ko/ko_KR/kss), [luxembourgish-marylux](https://huggingface.co/rhasspy/piper-voices/tree/main/lb/lb_LU/marylux), [russian-ruslan](https://huggingface.co/rhasspy/piper-voices/tree/main/ru/ru_RU/ruslan), [turkish-dfki](https://huggingface.co/rhasspy/piper-voices/tree/main/tr/tr_TR/dfki) |
+
+#### What Piper's voices learned from
+
+As their makers say. Where the license of a voice asks for attribution, this and the voice's page, linked above, give it.
+
+| Voice | Recordings |
+|---|---|
+| albanian-edon | <https://huggingface.co/edonseki/folsh.ai> |
+| armenian-gor | <https://huggingface.co/davit312/piper-TTS-Armenian> |
+| basque-antton | <https://huggingface.co/datasets/itzune/antton-dataset> |
+| basque-maider | <https://huggingface.co/datasets/itzune/maider-dataset> |
+| bulgarian-dimitar | <https://github.com/OHF-Voice/voice-datasets> |
+| catalan-ona | <https://collectivat.cat/asr#upc-festcat-tts-corpora> |
+| catalan-pau | <https://collectivat.cat/asr#upc-festcat-tts-corpora> |
+| czech-jirka | <https://github.com/OHF-Voice/voice-datasets> |
+| czech-kasandra | <https://huggingface.co/ondrazarici/Cassandra-Kasandra-piper-cz> |
+| danish-talesyntese | <https://www.nb.no/sprakbanken/en/resource-catalogue/oai-nb-no-sbr-21/> |
+| dutch-alex | <https://github.com/OHF-Voice/voice-datasets> |
+| dutch-nathalie | <https://github.com/OHF-Voice/voice-datasets> |
+| dutch-pim | <https://github.com/OHF-Voice/voice-datasets> |
+| dutch-rdh | <https://github.com/r-dh/dutch-vl-tts> |
+| dutch-ronnie | <https://github.com/OHF-Voice/voice-datasets> |
+| estonian-news | <https://metashare.ut.ee/repository/browse/speech-corpus-of-estonian-news-sentences/37b7c5d6a0d411eebb4773db10791bcfb0c0cf788d2d4030bfaf2f2e6e55dd8d/> <https://arxiv.org/abs/2010.02636> |
+| finnish-harri | <https://www.kaggle.com/bryanpark/finnish-single-speaker-speech-dataset> |
+| french-siwis | <https://datashare.is.ed.ac.uk/handle/10283/2353> |
+| french-tom | <https://git.bksp.space/Tjiho/French-tts-model-piper> |
+| french-upmc | <https://github.com/marytts/upmc-jessica-data> <https://github.com/marytts/upmc-pierre-data> <http://creativecommons.org/licenses/by-sa/4.0/> |
+| german-kerstin | <https://github.com/OHF-Voice/voice-datasets> |
+| german-thorsten | <https://github.com/thorstenMueller/Thorsten-Voice> |
+| greek-rapunzelina | <https://www.kaggle.com/datasets/bryanpark/greek-single-speaker-speech-dataset> |
+| hindi-pratham | <http://creativecommons.org/licenses/by-nc-sa/4.0/> |
+| hindi-priyamvada | <http://creativecommons.org/licenses/by-nc-sa/4.0/> |
+| hindi-rohan | <https://www.iitm.ac.in/donlab/indictts> <https://www.iitm.ac.in/donlab/indictts/downloads/license.pdf> |
+| hungarian-anna | <https://github.com/OHF-Voice/voice-datasets> |
+| hungarian-berta | <https://github.com/OHF-Voice/voice-datasets> |
+| hungarian-imre | <https://github.com/OHF-Voice/voice-datasets> |
+| icelandic-bui | <http://hdl.handle.net/20.500.12537/104> |
+| icelandic-salka | <http://hdl.handle.net/20.500.12537/104> |
+| icelandic-steinn | <http://hdl.handle.net/20.500.12537/104> |
+| icelandic-ugla | <http://hdl.handle.net/20.500.12537/104> |
+| italian-paola | <https://github.com/OHF-Voice/voice-datasets> |
+| italian-serena | <https://huggingface.co/datasets/committa/serena-synthetic-it-27h> |
+| kazakh-issai | <https://github.com/IS2AI/Kazakh_TTS> |
+| korean-kss | <https://www.kaggle.com/datasets/bryanpark/korean-single-speaker-speech-dataset> <https://creativecommons.org/licenses/by-nc-sa/4.0/> |
+| latvian-aivars | <https://huggingface.co/RaivisDejus/Piper-lv_LV-Aivars-medium> |
+| lithuanian-reginute | <https://huggingface.co/datasets/meldynamics/liepa-tts> |
+| luxembourgish-marylux | <https://github.com/marytts/marylux-data> <http://creativecommons.org/licenses/by-nc-sa/4.0/> |
+| malayalam-arjun | <https://www.kaggle.com/code/mpwolke/indic-tts-malayalam-speech-corpus> |
+| malayalam-meera | <https://www.kaggle.com/code/mpwolke/indic-tts-malayalam-speech-corpus> |
+| nepali-chitwan | <https://github.com/OHF-Voice/voice-datasets> |
+| norwegian-talesyntese | <https://www.nb.no/sprakbanken/en/resource-catalogue/oai-nb-no-sbr-15/> |
+| persian-amir | <https://datacula.com/tts-databases> |
+| persian-ganji | <https://tts.datacula.com/> |
+| persian-reza | <https://huggingface.co/datasets/mah92/Hedayatfar-Persian-Quran-Audio-Dataset> <https://huggingface.co/datasets/mah92/Ibrahim-Walk-English-Quran-Audio-Dataset> |
+| polish-darkman | <https://github.com/OHF-Voice/voice-datasets> |
+| polish-gosia | <https://github.com/OHF-Voice/voice-datasets> |
+| polish-mc-speech | <https://www.kaggle.com/datasets/czyzi0/the-mc-speech-dataset> |
+| portuguese-cadu | <https://github.com/OHF-Voice/voice-datasets> |
+| portuguese-faber | <https://github.com/OHF-Voice/voice-datasets> |
+| portuguese-jeff | <https://github.com/OHF-Voice/voice-datasets> |
+| romanian-mihai | <https://github.com/OHF-Voice/voice-datasets> |
+| russian-denis | <https://github.com/OHF-Voice/voice-datasets> |
+| russian-dmitri | <https://github.com/OHF-Voice/voice-datasets> |
+| russian-ruslan | <https://ruslan-corpus.github.io/> <https://creativecommons.org/licenses/by-nc-sa/4.0/> |
+| slovak-lili | <https://github.com/OHF-Voice/voice-datasets> |
+| slovenian-artur | <https://huggingface.co/datasets/ppisljar/artur_studio_tts/> <https://creativecommons.org/licenses/by/4.0/> |
+| spanish-ald | <https://huggingface.co/datasets/rmcpantoja/Ald_Mexican_Spanish_speech_dataset> <http://unlicense.org> |
+| spanish-claude | <https://huggingface.co/spaces/HirCoir/Piper-TTS-Spanish> |
+| spanish-daniela | <https://www.openslr.org/61/> |
+| spanish-davefx | <https://github.com/OHF-Voice/voice-datasets> |
+| spanish-sharvard | <https://datashare.ed.ac.uk/handle/10283/574> <http://creativecommons.org/licenses/by/3.0/> <https://www.tandfonline.com/doi/abs/10.3109/14992027.2014.907507> |
+| swedish-alma | <https://huggingface.co/yeagersthlm/piper-voice-sv-alma> |
+| swedish-nst | <https://www.nb.no/sprakbanken/en/resource-catalogue/oai-nb-no-sbr-17/> |
+| telugu-maya | <https://www.iitm.ac.in/donlab/indictts> |
+| telugu-venkatesh | <https://huggingface.co/datasets/ai4bharat/indicvoices_r> |
+| turkish-dfki | <https://github.com/marytts/dfki-ot-data/> <https://creativecommons.org/licenses/by-nc-sa/4.0/> |
+| ukrainian-mykyta | <https://github.com/egorsmkv/ukrainian-tts-datasets> |
+| ukrainian-tetiana | <https://github.com/egorsmkv/ukrainian-tts-datasets> |
+| urdu-fasih | <https://github.com/OHF-Voice/piper1-gpl> <https://huggingface.co/IhorShevchuk/piper-voice-ur-fasih/resolve/main/samples/sample.wav"></audio>|> <https://huggingface.co/IhorShevchuk/piper-voice-ur-fasih/resolve/main/samples/sample_1.wav"></audio>|> <https://huggingface.co/IhorShevchuk/piper-voice-ur-fasih/resolve/main/samples/sample_2.wav"></audio>|> <https://huggingface.co/IhorShevchuk/piper-voice-ur-fasih/resolve/main/samples/sample_3.wav"></audio>|> <https://huggingface.co/IhorShevchuk/piper-voice-ur-fasih/resolve/main/samples/sample_4.wav"></audio>|> <https://huggingface.co/IhorShevchuk/piper-voice-ur-fasih/resolve/main/samples/sample_5.wav"></audio>|> |
+| vietnamese-vais1000 | <https://ieee-dataport.org/documents/vais-1000-vietnamese-speech-synthesis-corpus> <https://creativecommons.org/licenses/by/4.0/> |
+| welsh-bu-tts | <https://huggingface.co/datasets/techiaith/bu-tts-cy-en> |
+
+These began as a voice trained on reader 92, Cori Samuel, of [Hi-Fi Multi-Speaker English TTS](https://www.openslr.org/109/) by NVIDIA ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)): basque-maider, catalan-ona, czech-jirka, dutch-nathalie, estonian-news, french-siwis, french-upmc, german-kerstin, greek-rapunzelina, hungarian-anna, hungarian-berta, italian-paola, korean-kss, luxembourgish-marylux, malayalam-meera, polish-gosia, portuguese-faber, russian-dmitri, slovak-lili, spanish-sharvard, telugu-maya, vietnamese-vais1000, welsh-bu-tts.
+
 ## Inside the downloaded programs
 
-**quickai-voice 0.6.1** as a whole is under the GPL-3.0, because it contains espeak-ng. Anyone may use it for any purpose, at work
+**quickai-voice 0.7.0** as a whole is under the GPL-3.0, because it contains espeak-ng. Anyone may use it for any purpose, at work
 too. Whoever passes it on has to pass on its license and offer its source. It is made from:
 
 | Part | License | Source |
 |---|---|---|
-| quickai-voice itself | GPL-3.0 | [everybodyai/quickai-voice, v0.6.1](https://github.com/everybodyai/quickai-voice/tree/v0.6.1) |
+| quickai-voice itself | GPL-3.0 | [everybodyai/quickai-voice, v0.7.0](https://github.com/everybodyai/quickai-voice/tree/v0.7.0) |
 | espeak-ng, © Jonathan Duddington, Reece H. Dunn and others | GPL-3.0 or later; its Unicode data, Unicode license | [the version used](https://github.com/csukuangfj/espeak-ng/tree/ed530aa113046142eb5115cf2fc9157854d0ffe1) |
+| How the voice model Mithi v2 Flash is computed (its folder `mithi`, without weights), made from the program of Oomni | Apache-2.0, in `LICENSE-mithi.txt`, which comes with the program | [Oomni/mithi-v2-flash](https://huggingface.co/Oomni/mithi-v2-flash) |
 | sherpa-onnx 1.13.8, with code from Kaldi and k2 | Apache-2.0 | [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx/tree/v1.13.8) |
 | ONNX Runtime 1.28.2, © Microsoft | MIT; its own parts are in `ThirdPartyNotices-onnxruntime.txt`, which comes with the program | [microsoft/onnxruntime](https://github.com/microsoft/onnxruntime) |
 | miniaudio 0.11.25, by David Reid | public domain or MIT-0 | [mackron/miniaudio](https://github.com/mackron/miniaudio) |

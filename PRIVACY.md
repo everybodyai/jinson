@@ -1,6 +1,6 @@
 # Privacy
 
-What Jinson sends, and to whom. For Jinson 0.3.3.
+What Jinson sends, and to whom. For Jinson 0.3.4.
 
 **Jinson has no account with us, and is made to send us nothing:** no usage figures, no error reports, no recordings.
 
@@ -26,7 +26,11 @@ your computer.
 
 - **Sound.** It is turned into text on your computer and then dropped. If you teach Jinson your voice, those recordings are kept
   on your computer until you delete them.
-- **Your settings, topics, skills and experts,** and the history, which is off until you switch it on.
+- **The recorder,** off until you start it under *History*. Until you stop it, it keeps **everything the microphone hears**, others
+  in the room and passwords said aloud included, and what happened when. Jinson deletes each recording after 7 days, or
+  the next time you open it after that. You can delete it sooner. Tell the people around you.
+- **Your settings, topics, skills and experts,** and the history, which is off until you switch it on. What experts did
+  and what you answered them is in their log.
 - **Your keys.** Each is sent only to the service it is for.
 
 ## What else Jinson connects to
